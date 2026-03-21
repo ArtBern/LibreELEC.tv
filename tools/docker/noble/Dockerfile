@@ -39,3 +39,5 @@ RUN update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-14 100 \
 RUN update-alternatives --config gcc
 
 USER docker
+# Mounted repo at /build is owned by host user; Git 2.35+ refuses it without this.
+RUN git config --global --add safe.directory /build

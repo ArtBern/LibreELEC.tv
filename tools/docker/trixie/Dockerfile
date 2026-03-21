@@ -32,3 +32,4 @@ RUN apt-get update \
 RUN rm -rf /var/lib/apt/lists/*
 
 USER docker
+RUN git config --global --add safe.directory /build

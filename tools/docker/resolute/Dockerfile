@@ -39,3 +39,4 @@ RUN update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-15 100 \
 RUN update-alternatives --config gcc
 
 USER docker
+RUN git config --global --add safe.directory /build

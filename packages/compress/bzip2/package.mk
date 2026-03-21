@@ -4,10 +4,11 @@
 
 PKG_NAME="bzip2"
 PKG_VERSION="1.0.8"
-PKG_SHA256="ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+PKG_SHA256="db106b740252669664fd8f3a1c69fe7f689d5cd4b132f82ba82b9afba27627df"
 PKG_LICENSE="GPL"
 PKG_SITE="https://sourceware.org/bzip2/"
-PKG_URL="https://sourceware.org/pub/bzip2/bzip2-${PKG_VERSION}.tar.gz"
+# GitHub mirror (devkitPro/bzip2) — надёжнее, чем sourceware при нестабильной сети
+PKG_URL="https://github.com/devkitPro/bzip2/archive/refs/tags/bzip2-${PKG_VERSION}.tar.gz"
 PKG_DEPENDS_HOST="ccache:host"
 PKG_DEPENDS_TARGET="make:host gcc:host"
 PKG_LONGDESC="A high-quality bzip2 data compressor."
